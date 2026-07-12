@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aether - Clean Discovery Search</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="search-header">
+      <div class="logo-area" id="logo-home">
+        <h1 class="logo-title">aether</h1>
+        <p class="logo-subtitle">the ad-free, non-commercial gateway to the deep classic web</p>
+      </div>
+    </header>
+
+    <!-- Search Section -->
+    <main class="search-container">
+      <form id="search-form" class="search-form">
+        <div class="input-wrapper">
+          <input
+            type="text"
+            id="search-input"
+            placeholder="Search for vintage computing, personal logs, homepages..."
+            required
+            autocomplete="off"
+            autofocus
+          >
+          <button type="submit" class="btn btn-search">Search</button>
+        </div>
+
+        <!-- Filter Toggles -->
+        <div class="filter-toggles">
+          <label class="toggle-container" title="Block commercial sites like Amazon, Pinterest, Reddit, Quora, etc.">
+            <input type="checkbox" id="exclude-seo-toggle" checked>
+            <span class="toggle-label">🛡️ Hide Commercial & SEO Giants</span>
+          </label>
+          <label class="toggle-container" title="Only show results from independent/classic lightweight pages (Wiby)">
+            <input type="checkbox" id="classic-only-toggle">
+            <span class="toggle-label">📜 Classic Web Only</span>
+          </label>
+          <label class="toggle-container" title="Filter for textfiles, BBS, retro pages with minimal JavaScript or heavy styles">
+            <input type="checkbox" id="text-only-toggle">
+            <span class="toggle-label">📁 Text-Only / Retro Archives</span>
+          </label>
+        </div>
+
+        <div class="action-buttons">
+          <button type="button" id="surprise-btn" class="btn btn-secondary">✨ Surprise Me (Random Portal)</button>
+        </div>
+      </form>
+
+      <!-- Status / Loader -->
+      <div id="status-message" class="status-message hidden">
+        <div class="spinner"></div>
+        <span id="status-text">Searching the buried depths of the net...</span>
+      </div>
+
+      <!-- Results Area -->
+      <section id="results-section" class="results-section hidden">
+        <div class="results-meta">
+          <span id="results-count">Found 0 gems</span>
+          <span class="anti-ad-badge">✨ 100% Ad-Free & Uncensored</span>
+        </div>
+        <div id="results-list" class="results-list"></div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <p>Built for the open, human-created web. Free from algorithmic monopolies, sponsored index bias, and tracking.</p>
+      <div class="footer-links">
+        <a href="https://wiby.me/" target="_blank" rel="noopener">Wiby Search</a>
+        <a href="https://search.marginalia.nu/" target="_blank" rel="noopener">Marginalia Search</a>
+        <a href="http://textfiles.com/" target="_blank" rel="noopener">Textfiles</a>
+        <a href="https://neocities.org/" target="_blank" rel="noopener">Neocities</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
